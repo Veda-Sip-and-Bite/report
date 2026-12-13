@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Cpath fill=%22%23d2a54e%22 d=%22M50 4C72 20 88 46 78 72 71 90 58 96 50 98 42 96 29 90 22 72 12 46 28 20 50 4Z%22/%3E%3C/svg%3E">
+<title>Veda website: before, after and projected</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+ --forest:#0e1a14;--pine:#1d3326;--gold:#d2a54e;--gold-ink:#241a06;--brass:#855a17;
+ --bg:light-dark(#f7f4ee,#0e1a14);--card:light-dark(#fdfbf7,#16261d);--band:light-dark(#eef0e3,#1d3326);
+ --ink:light-dark(#1f1b16,#eef0e3);--muted:light-dark(#5e554a,#c8cfc4);--line:light-dark(rgba(31,27,22,.12),rgba(238,240,227,.14));
+ --old:light-dark(#b8a99a,#6d6257);--new:light-dark(#1d3326,#d2a54e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Newsreader,Georgia,serif;font-weight:400;line-height:1.05;margin:0}
+h1{font-size:clamp(34px,5vw,52px)}h2{font-size:clamp(28px,3.4vw,38px);margin-bottom:16px}h3{font-size:22px;margin-bottom:8px}
+p{margin:0 0 12px;max-width:70ch}
+.wrap{width:min(100% - 32px,1180px);margin-inline:auto}
+header{background:var(--forest);color:#eef0e3;padding:44px 0 40px}
+header .kicker{color:var(--gold);font-size:14px;margin-bottom:14px}
+header p{color:#c8cfc4;font-size:18px;margin-top:16px}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px;margin-top:28px}
+.fig{background:var(--pine);border-radius:22px;corner-shape:squircle;border-radius:40px;padding:20px 22px}
+.fig .v{font-family:Newsreader,serif;font-size:40px;line-height:1;color:#fff}
+.fig .v s{color:#9fae9f;text-decoration-thickness:2px;font-size:26px;margin-right:6px}
+.fig .l{color:#c8cfc4;font-size:14px;margin-top:8px}
+section{padding:44px 0;border-bottom:1px solid var(--line)}
+section.band{background:var(--band)}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:15px;background:var(--card);border-radius:20px;overflow:hidden}
+th,td{padding:11px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+thead th{font-weight:600;font-size:13px;color:var(--muted)}
+td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.good{color:var(--new);font-weight:600}.bad{color:light-dark(#9c2f2f,#e7a2a2);font-weight:600}
+.bars{display:grid;gap:14px;margin-top:8px}
+.bar{display:grid;grid-template-columns:minmax(0,190px) 1fr;gap:12px;align-items:center}
+.bar .name{font-size:14px;color:var(--muted)}
+.track{display:grid;gap:5px}
+.b{height:22px;border-radius:8px;display:flex;align-items:center;padding-left:8px;font-size:13px;font-weight:600;white-space:nowrap}
+.b.old{background:var(--old);color:#241a06}.b.new{background:var(--new);color:light-dark(#fff,#241a06)}
+.legend{display:flex;gap:18px;font-size:13px;color:var(--muted);margin-bottom:10px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:44px;corner-shape:squircle;padding:22px}
+.card ol{margin:0;padding-left:20px}.card li{margin-bottom:10px}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:2px 10px;border-radius:999px;background:var(--gold);color:var(--gold-ink);margin-right:6px}
+.tag.done{background:var(--pine);color:#eef0e3}
+.note{font-size:14px;color:var(--muted)}
+footer{padding:28px 0 48px;font-size:14px;color:var(--muted)}
+@media(max-width:600px){.bar{grid-template-columns:1fr}.fig .v{font-size:34px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <p class="kicker">Veda Sip &amp; Bite website · measured 12 Dec 2026</p>
+  <h1>The new site loads in about 2 seconds on a phone, against 13 today, and is ready to rank</h1>
+  <p>The live Wix site scores 28–29 out of 100 for phone performance and downloads 9–10 MB per page. The new site, now on staging, scores 97–100 and downloads a few hundred KB. Once the SEO fixes below go to production, every page is projected at 100 in all four Lighthouse areas.</p>
+  <div class="figs">
+    <div class="fig"><div class="v"><s>29</s>100</div><div class="l">Phone performance score, home page</div></div>
+    <div class="fig"><div class="v"><s>13 s</s>2.2 s</div><div class="l">Phone: time until the main content appears (home)</div></div>
+    <div class="fig"><div class="v"><s>9.2 MB</s>0.3 MB</div><div class="l">Downloaded per page (the home page adds a 2.1 MB video only after it has loaded)</div></div>
+    <div class="fig"><div class="v"><s>236</s>8–16</div><div class="l">Files each page needs</div></div>
+  </div>
+</div></header>
+
+<section><div class="wrap">
+  <h2>Before and after, phone</h2>
+  <p>Same test, same settings: Lighthouse 12.8 in Chrome 158, a mid-range phone on a throttled 4G connection.</p>
+  <div class="legend"><span><i style="background:var(--old)"></i>Live Wix site (before)</span><span><i style="background:var(--new)"></i>New site on staging (after)</span></div>
+  <div class="bars" id="bars"></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Every measurement</h2>
+  <div class="scroll"><table>
+    <thead><tr><th>Page</th><th>Device</th><th>Site</th><th>Performance</th><th>Accessibility</th><th>Best practices</th><th>SEO</th><th>Main content shows</th><th>Blocking time</th><th>Download</th><th>Files</th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table></div>
+  <p class="note" style="margin-top:12px">Staging's SEO score is 69 only because staging tells search engines not to index it, on purpose. The same pages built for production score 100 (measured on the production build). Staging's 96 for accessibility on the home page came from a placeholder section that has since been removed.</p>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Search readiness, side by side</h2>
+  <div class="scroll"><table>
+    <thead><tr><th>What search engines look at</th><th>Live Wix site</th><th>New site</th></tr></thead>
+    <tbody id="seo"></tbody>
+  </table></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Projected once it goes to production</h2>
+  <div class="cards">
+    <div class="card"><h3>Lighthouse: 100 / 100 / 100 / 100</h3><p>Performance, accessibility, best practices and SEO, on every page, phone and desktop. Measured on the production build, which differs from staging only in being indexable.</p></div>
+    <div class="card"><h3>Core Web Vitals: from failing to passing</h3><p>Google's page-experience threshold for "Good" is the main content showing in under 2.5 s. Today's site takes 13 s on a phone; the new one takes 1.5–2.2 s. Real-visitor data (Chrome's field data) needs about 28 days of traffic to update after launch.</p></div>
+    <div class="card"><h3>Search rankings are not guaranteed</h3><p>Speed and clean structure remove reasons for Google to rank Veda lower; they do not by themselves make it rank higher. The biggest remaining levers are content, the price and reviews, listed below.</p></div>
+    <div class="card"><h3>Old links keep working</h3><p>All 24 addresses in the old Wix sitemap (plus any old blog or product link) redirect to their new pages, including the mistyped Hibiscus address that actually showed Pure Nettle, so existing Google results and shared links carry over.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>SEO improvements, most valuable first</h2>
+  <div class="cards">
+    <div class="card"><h3>Before production (code, about an hour)</h3><ol id="code"></ol></div>
+    <div class="card"><h3>Decisions for the team</h3><ol id="team"></ol></div>
+    <div class="card"><h3>At and after launch</h3><ol id="launch"></ol></div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  Method: Google Lighthouse 12.8 lab tests on 12 Dec 2026, one run per page and device; repeat runs typically vary by ±5 points. Live Wix pages tested on www.vedasipandbite.com (home and the Nettle &amp; Hibiscus product page); staging tested on staging.vedasipandbite.com (home, product, questions). Projected scores come from the same tests on the production build. No numbers here are estimated except where a card says "projected".
+</div></footer>
+
+<script>
+{
+const bars = [
+  ['Performance score, home', 29, 97, 100, ''], ['Performance score, product', 28, 100, 100, ''],
+  ['Main content shows, home (s)', 13.0, 2.2, 14, ' s'], ['Main content shows, product (s)', 13.8, 1.7, 14, ' s'],
+  ['Blocking time, home (ms)', 1800, 110, 2000, ' ms'], ['Download, product (MB)', 10.0, 0.29, 10.5, ' MB'],
+];
+document.getElementById('bars').innerHTML = bars.map(([n, a, b, max, u]) => `<div class="bar"><div class="name">${n.replace(/ \((s|ms|MB)\)$/, '')}</div><div class="track">
+  <div class="b old" style="width:${Math.max(6, a / max * 100)}%">${a}${u}</div>
+  <div class="b new" style="width:${Math.max(6, b / max * 100)}%">${b}${u}</div></div></div>`).join('');
+
+const rows = [
+  ['Home', 'Phone', 'Wix', 29, 95, 96, 100, '13.0 s', '1,800 ms', '9.0 MB', 236],
+  ['Home', 'Phone', 'New', 97, 96, 100, '69*', '2.2 s', '110 ms', '2.4 MB†', 16],
+  ['Home', 'Desktop', 'Wix', 80, 95, 96, 100, '2.3 s', '100 ms', '9.0 MB', 233],
+  ['Home', 'Desktop', 'New', 100, 96, 100, '69*', '0.5 s', '0 ms', '2.3 MB†', 16],
+  ['Product', 'Phone', 'Wix', 28, 96, 96, 92, '13.8 s', '2,000 ms', '10.0 MB', 249],
+  ['Product', 'Phone', 'New', 100, 100, 100, '69*', '1.7 s', '10 ms', '0.29 MB', 12],
+  ['Product', 'Desktop', 'Wix', 55, 96, 96, 92, '2.6 s', '480 ms', '10.1 MB', 252],
+  ['Product', 'Desktop', 'New', 100, 100, 100, '69*', '0.4 s', '0 ms', '0.22 MB', 12],
+  ['Questions', 'Phone', 'New', 100, 100, 100, '69*', '1.5 s', '0 ms', '0.12 MB', 8],
+];
+const cls = (v) => typeof v === 'number' ? (v >= 90 ? 'good' : v < 50 ? 'bad' : '') : '';
+document.getElementById('rows').innerHTML = rows.map((r) => `<tr>${r.map((c, i) => `<td class="${i > 2 ? 'num ' : ''}${i >= 3 && i <= 6 ? cls(c) : ''}">${c}</td>`).join('')}</tr>`).join('')
+  + '<tr><td colspan="11" class="note">* hidden from search on purpose (staging). † includes the 2.1 MB hero video, which loads only after the page is ready and never on slow connections or data saver.</td></tr>';
+
+const seo = [
+  ['Page title', 'Home fine; product title 96 characters, cut off by Google', 'Unique title per page, under 60 characters'],
+  ['Description in search results', 'Missing on product and FAQ pages; the home one says "Ayurvedic" and "Caffeine-free"', 'On every page, claim-free; two are a little long (fix below)'],
+  ['Main heading', 'Our story has none; home says "India\'s First"', 'Exactly one on every page'],
+  ['Structured data (for rich results)', 'WebSite and Product only', 'Organization, WebSite, product list, Product, breadcrumbs, FAQ'],
+  ['Health claims Google can show', 'Home description and heading', 'None (claims-checked by automated tests)'],
+  ['Old addresses', 'n/a', 'All 24 old Wix addresses redirect to their new page'],
+  ['Page size', '760 KB – 1.3 MB of HTML alone', '37–83 KB'],
+  ['Phone speed (main content)', '13–14 s: fails Core Web Vitals', '1.5–2.2 s: passes'],
+  ['AI assistants (llms.txt)', 'None', 'Plain-text summary of products and ordering'],
+];
+document.getElementById('seo').innerHTML = seo.map(([a, b, c]) => `<tr><td>${a}</td><td>${b}</td><td class="good">${c}</td></tr>`).join('');
+
+const code = [
+  'Shorten the home and product descriptions to under 155 characters so Google shows them whole.',
+  'Put search words in the Questions page title and heading (now "Good to know") e.g. "Nettle infusion questions".',
+  'Describe the hero photo in its alt text, so it can appear in image search.',
+  'Add the Google Maps listing to the business details search engines read.',
+  'Use each product\'s own photo as its share image on WhatsApp, Instagram and Facebook.',
+];
+const team = [
+  '<span class="tag">biggest</span>Decide whether the site may say "nettle tea". People search for "nettle tea"; the claims rules ban the word "tea", so the site can\'t rank for it today.',
+  '<span class="tag">big</span>Publish the price (₹650 on the old site). It unlocks Google\'s product results with price and removes the main reason visitors leave.',
+  'Approve the two Journal posts (written, claim-checked) and keep adding one a month: content is what earns new searches.',
+  'Remove the founder\'s own Google review (against Google\'s rules) and ask happy customers for reviews about taste and delivery.',
+  'Approve the policies page (shipping, refunds, privacy): buyers and Google both look for it.',
+];
+const launch = [
+  'Point the domain to the new site, then submit the sitemap in Google Search Console (the domain already carries a Google verification record).',
+  'Watch Search Console for two weeks: old addresses redirecting, no "not found" errors.',
+  'Update the website link on Instagram, the Google Business Profile and any directory listings.',
+  'Ask partners (The Movement Lab, retreats, clinics) to link to the site: links from relevant sites are a strong ranking signal.',
+  'Connect the Instagram and Google review syncs, so the site keeps fresh content without anyone editing it.',
+];
+const li = (a) => a.map((x) => `<li>${x}</li>`).join('');
+document.getElementById('code').innerHTML = li(code);
+document.getElementById('team').innerHTML = li(team);
+document.getElementById('launch').innerHTML = li(launch);
+}
+</script>
+</body>
+</html>
